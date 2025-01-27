@@ -7,14 +7,14 @@
 # Downloads #
 
 ## Operating-System Specific Downloads ##
-* [Windows 32-bit Beta version from 2024-12-24](https://bitbucket.org/daikatana13/daikatana/downloads/DK_EXE_122424_SLIM.EXE)
+* [Windows 32-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_SLIM.EXE)
     * To download Pak5.pak (optional 32-bit textures) and Pak6.pak see Additional Maps and Textures or use the [Windows Auto-Updater](https://bitbucket.org/daikatana13/daikatana/downloads/dk_upd.exe)
-* [Windows 32-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](https://bitbucket.org/daikatana13/daikatana/downloads/DK_EXE_122424_FULL.EXE)
-* [Windows 64-bit Beta version from 2024-12-24](https://bitbucket.org/daikatana13/daikatana/downloads/DK_EXE_122424_SLIM_x64.EXE)
+* [Windows 32-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](hhttps://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_FULL.EXE)
+* [Windows 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_SLIM_x64.EXE)
 * [Windows 64-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](https://bitbucket.org/daikatana13/daikatana/downloads/DK_EXE_122424_FULL_x64.EXE)
-* [Linux 32-bit Beta version from 2024-12-24](https://bitbucket.org/daikatana13/daikatana/downloads/Daikatana-Linux-2024-12-24.tar.bz2)
-* [Linux 64-bit Beta version from 2024-12-24](https://bitbucket.org/daikatana13/daikatana/downloads/Daikatana-Linux-2024-12-24-x64.tar.bz2)
-* [FreeBSD 64-bit Beta version from 2024-12-24](https://bitbucket.org/daikatana13/daikatana/downloads/Daikatana-FreeBSD-2024-12-24-x64-tar.xz)
+* [Linux 32-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-Linux-2024-12-24.tar.bz2)
+* [Linux 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-Linux-2024-12-24-x64.tar.bz2)
+* [FreeBSD 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-FreeBSD-2024-12-24-x64-tar.xz)
 * [macOS/OSX build for 64bit Intel and Apple Silicon](https://macsourceports.com/game/daikatana)
 
 ## Additional Maps and Textures ##
