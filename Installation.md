@@ -65,7 +65,7 @@ Backup your current.cfg file.  In very rare instances the config file may be ove
 ## Windows ##
 Download and run the installer.  For the installation folder select the root directory of your Daikatana installation.  For Steam users this is probably located at `"%ProgramFiles%\Steam\SteamApps\common\Daikatana"` for `32-bit` and at `"%ProgramFiles(x86)%\Steam\SteamApps\common\Daikatana"` for `64-bit`. After install run `daikatana.exe`.
 
-For 3DFX Voodoo users you must install [WickedGL](https://bitbucket.org/daikatana13/daikatana/downloads/wickedgl302_3dfx_Voodoo_Cards.zip).  You can use later versions of MesaFX but they aren't as fast.  On startup WickedGL will say it's a demo, but there is no restriction.  Simply press 'c' to continue.
+For 3DFX Voodoo users you must install [WickedGL](https://github.com/maraakate/daikatana/tree/master/assets/wickedgl302_3dfx_Voodoo_Cards.zip).  You can use later versions of MesaFX but they aren't as fast.  On startup WickedGL will say it's a demo, but there is no restriction.  Simply press 'c' to continue.
 
 ## Linux ##
 ### Dependencies ###
@@ -91,7 +91,7 @@ WARNING: No string for function at address 0xf27eaa00 in func_list[]!
    INFO: That function is from /home/caedes/gamedev/Daikatana/Daikatana-Source/bin/debug-i386/dlls/physics.so
 !!! Please report this as a bug !!!
 ```
-In that case, please create an issue in our [Issue Tracker](https://bitbucket.org/DGibson/daikatana-1.3/issues?status=new&status=open) (or comment on an existing one for the same topic) and include the contents of your `/home/YourUserName/.local/share/Daikatana/data/dk-missing-fns.txt` file.
+In that case, please create an issue in our [Issue Tracker](https://github.com/maraakate/daikatana/issues) (or comment on an existing one for the same topic) and include the contents of your `/home/YourUserName/.local/share/Daikatana/data/dk-missing-fns.txt` file.
 
 Thanks! :-)
 
