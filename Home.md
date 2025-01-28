@@ -1,6 +1,6 @@
 # Welcome to the Daikatana 1.3 Project Page
 ## *This is a bugfixed Version of Daikatana for Windows, Linux and FreeBSD*
-![DaikatanaLogo_med.jpg](https://bitbucket.org/repo/A8pKdX/images/2804040869-DaikatanaLogo_med.jpg)
+![DaikatanaLogo_med.jpg](https://github.com/maraakate/daikatana/blob/master/assets/DaikatanaLogo_med.jpg)
 ## [Downloads](Downloads) ##
 
 ## [Where to get the game and How to Install](Installation) ##
