@@ -18,10 +18,10 @@
 * [macOS/OSX build for 64bit Intel and Apple Silicon](https://macsourceports.com/game/daikatana)
 
 ## Additional Maps and Textures ##
-* [pak6.pak containing fixed/updated Levels from 2022-12-22](https://bitbucket.org/daikatana13/daikatana/downloads/pak6-2022-12-22.zip)
+* [pak6.pak containing fixed/updated Levels from 2022-12-22](https://github.com/maraakate/daikatana/tree/master/assets/pak6-2022-12-22.zip)
     * This file is missing in the Linux, FreeBSD and OSX builds and the "SLIM" Windows builds, to keep download file sizes low. You probably want this!
     * extract and put the contained pak6.pak into your `daikatana/data/` dir
-* 32-bit textures and unified loadscreens: [pak5.pak](http://dk.toastednet.org/DK13/pak5.zip)
+* 32-bit textures and unified loadscreens: [pak5.pak](https://dk.toastednet.org/DK13/pak5.zip)
     * Unzip and put the pak5.pak into your `Daikatana/data/` directory.
 * A pak9.pak containing most user community maps (excluding some unfinished/unpolished ones): [pak9.zip](https://dk.toastednet.org/Maps/pak9.zip).  [Last Updated 2021-06-02]
     * un7zip and put the pak9.pak into your `Daikatana/data/` directory.
@@ -33,8 +33,8 @@
 * [OGG soundtrack](https://dk.toastednet.org/Music/Daikatana_OGG_music.zip).  Normalized to -1db for all tracks.  For use with builds after July 4, 2016 with s_preferred_music_format and s_preferred_music_extension CVAR on OpenAL Windows Builds.  Approx. ~300mb.
 
 ## Editing Tools ##
-* [Map creation tools for Windows from 2020-02-06](https://bitbucket.org/daikatana13/daikatana/downloads/dktools_11h.7z)
-* [Map compiler, CSV/VSC generator, and PAK generator tools for Linux from 2018-03-30](https://bitbucket.org/daikatana13/daikatana/downloads/dktools_11f_test2_linux.tar.bz2)
+* [Map creation tools for Windows from 2020-02-06](https://github.com/maraakate/daikatana/tree/master/assets/dktools_11h.7z)
+* [Map compiler, CSV/VSC generator, and PAK generator tools for Linux from 2018-03-30](https://github.com/maraakate/daikatana/tree/master/assets/dktools_11f_test2_linux.tar.bz2)
 
 ## Language Packs ##
 * [French](https://github.com/maraakate/daikatana/tree/master/assets/DK_English_to_French.zip)
