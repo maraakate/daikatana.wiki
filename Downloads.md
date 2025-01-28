@@ -9,9 +9,9 @@
 ## Operating-System Specific Downloads ##
 * [Windows 32-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_SLIM.EXE)
     * To download Pak5.pak (optional 32-bit textures) and Pak6.pak see Additional Maps and Textures or use the [Windows Auto-Updater](https://github.com/maraakate/dk_upd/releases/download/v0.4/dk_upd_v0.4.zip)
-* [Windows 32-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](hhttps://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_FULL.EXE)
+* [Windows 32-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_FULL.EXE)
 * [Windows 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_SLIM_x64.EXE)
-* [Windows 64-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](https://bitbucket.org/daikatana13/daikatana/downloads/DK_EXE_122424_FULL_x64.EXE)
+* [Windows 64-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_FULL_x64.EXE)
 * [Linux 32-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-Linux-2024-12-24.tar.bz2)
 * [Linux 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-Linux-2024-12-24-x64.tar.bz2)
 * [FreeBSD 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-FreeBSD-2024-12-24-x64-tar.xz)
@@ -45,7 +45,7 @@
 ## Additional Stuff ##
 * [Windows Auto-Updater v0.4](https://github.com/maraakate/dk_upd/releases/download/v0.4/dk_upd_v0.4.zip).
 * [Windows Auto-Updater Source Code](https://github.com/maraakate/dk_upd/).
-* [GameSpy EncType0 Emulator/Master Server Source Code](https://bitbucket.org/maraakate/gsmaster).
+* [GameSpy EncType0 Emulator/Master Server Source Code](https://github.com/maraakate/gsmaster).
 * [Language DLL SDK](https://github.com/maraakate/dk13_language_sdk).
 * [Coop Checkpoints](https://github.com/maraakate/daikatana/tree/master/assets/coop_checkpoints_032817.zip).  If you have better placements or updates to this please open a ticket on the Issue Tracker.
 * [Daikatana Server Browser](https://github.com/maraakate/DK_Browser/releases/download/v0.1f-beta/DK_Browser_v01f.zip).  Based on r1ch's Gloom Server Browser source code.  Extract to your Daikatana directory and run DK_Browser.exe.  Source available [here](https://github.com/maraakate/DK_Browser).
