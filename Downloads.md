@@ -18,7 +18,7 @@
 * [macOS/OSX build for 64bit Intel and Apple Silicon](https://macsourceports.com/game/daikatana)
 
 ## Additional Maps and Textures ##
-* [pak6.pak containing fixed/updated Levels from 2022-12-22](https://github.com/maraakate/daikatana/tree/master/assets/pak6-2022-12-22.zip)
+* [pak6.pak containing fixed/updated Levels from 2022-12-22](https://maraakate.org/DK_Update/Download?_id=44912788-6a99-44f2-9b77-32d58640cd81&Type=2)
     * This file is missing in the Linux, FreeBSD and OSX builds and the "SLIM" Windows builds, to keep download file sizes low. You probably want this!
     * extract and put the contained pak6.pak into your `daikatana/data/` dir
 * 32-bit textures and unified loadscreens: [pak5.pak](https://dk.toastednet.org/DK13/pak5.zip)
