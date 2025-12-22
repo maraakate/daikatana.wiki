@@ -7,18 +7,18 @@
 # Downloads #
 
 ## Operating-System Specific Downloads ##
-* [Windows 32-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_SLIM.EXE)
+* [Windows 32-bit Beta version from 2025-12-21](https://github.com/maraakate/daikatana/releases/download/v12-21-2025/DK_EXE_122125_SLIM.EXE)
     * To download Pak5.pak (optional 32-bit textures) and Pak6.pak see Additional Maps and Textures or use the [Windows Auto-Updater](https://github.com/maraakate/dk_upd/releases/download/v0.4/dk_upd_v0.4.zip)
-* [Windows 32-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_FULL.EXE)
-* [Windows 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_SLIM_x64.EXE)
-* [Windows 64-bit Beta version from 2024-12-24 with Pak5.pak and Pak6.pak](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/DK_EXE_122424_FULL_x64.EXE)
-* [Linux 32-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-Linux-2024-12-24.tar.bz2)
-* [Linux 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-Linux-2024-12-24-x64.tar.bz2)
-* [FreeBSD 64-bit Beta version from 2024-12-24](https://github.com/maraakate/daikatana/releases/download/v12-24-2024/Daikatana-FreeBSD-2024-12-24-x64-tar.xz)
+* [Windows 32-bit Beta version from 2025-12-21 with Pak5.pak and Pak6.pak](https://github.com/maraakate/daikatana/releases/download/v12-21-2025/DK_EXE_122125_FULL.EXE)
+* [Windows 64-bit Beta version from 2025-12-21](https://github.com/maraakate/daikatana/releases/download/v12-21-2025/DK_EXE_122125_SLIM_x64.EXE)
+* [Windows 64-bit Beta version from 2025-12-21 with Pak5.pak and Pak6.pak](https://github.com/maraakate/daikatana/releases/download/v12-21-2025/DK_EXE_122125_FULL_x64.EXE)
+* [Linux 32-bit Beta version from 2025-12-21](https://github.com/maraakate/daikatana/releases/download/v12-21-2025/Daikatana-Linux-2025-12-21.tar.bz2)
+* [Linux 64-bit Beta version from 2025-12-21](https://github.com/maraakate/daikatana/releases/download/v12-21-2025/Daikatana-Linux-2025-12-21-x64.tar.bz2)
+* [FreeBSD 64-bit Beta version from 2025-12-21](https://github.com/maraakate/daikatana/releases/download/v12-21-2025/Daikatana-FreeBSD-2025-12-21-x64.tar.xz)
 * [macOS/OSX build for 64bit Intel and Apple Silicon](https://macsourceports.com/game/daikatana)
 
 ## Additional Maps and Textures ##
-* [pak6.pak containing fixed/updated Levels from 2022-12-22](https://maraakate.org/DK_Update/Download?_id=44912788-6a99-44f2-9b77-32d58640cd81&Type=2)
+* [pak6.pak containing fixed/updated Levels from 2025-12-21](https://maraakate.org/dk_update/Download/GetLatestBuild?Type=2&Pak=2)
     * This file is missing in the Linux, FreeBSD and OSX builds and the "SLIM" Windows builds, to keep download file sizes low. You probably want this!
     * extract and put the contained pak6.pak into your `daikatana/data/` dir
 * 32-bit textures and unified loadscreens: [pak5.pak](https://dk.toastednet.org/DK13/pak5.zip)
