@@ -64,3 +64,13 @@ Please note that /data is not appended to the environment variable.
 **Q**: Where can I donate?
 
 **A**: Due to the closed source nature of the code we can't accept donations directly for work on DK 1.3.  However, if you are interested in donating for the hosting costs of maraakate.org or development hardware please contact @Maraakate.
+
+
+**Q**: I'm getting timeouts or excessive drop packets when connecting and playing multiplayer games.  What is going on?
+
+**A**: Your router may be having issues with ports.  Be sure to open ranges 27980-27999 TCP and UDP on your router and firewall.  It's also best to avoid Network Address Translation (NAT) and Port Triggering as they tend not to play nicely with the older iD engine games.
+
+
+**Q**: I'm getting a 'VirtualAlloc' failure sometimes when connecting to a server or playing back certain demos.  What's going on?
+
+A: Unfortunately, a user map **"hotstreetrev1v2.bsp"** was hex edited to fix a bug and the padding was not set correctly.  Because of this problem it will sometimes load incorrectly and corrupt the heap.  There is a fixed version of this map available [here](http://dk.toastednet.org/dk_http/maps/hotstreetrev1v2.zip).  In order to play an old demo that uses this map you must set **cl_demo_skip_checksum** to 1 in the console.
