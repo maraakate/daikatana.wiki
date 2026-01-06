@@ -33,7 +33,7 @@
 * [OGG soundtrack](https://dk.toastednet.org/Music/Daikatana_OGG_music.zip).  Normalized to -1db for all tracks.  For use with builds after July 4, 2016 with s_preferred_music_format and s_preferred_music_extension CVAR on OpenAL Windows Builds.  Approx. ~300mb.
 
 ## Editing Tools ##
-* [Map creation tools for Windows from 2020-02-06](https://github.com/maraakate/daikatana/tree/master/assets/dktools_11h.7z)
+* [Map creation tools for Windows from 2026-01-06](https://github.com/maraakate/daikatana/tree/master/assets/dktools_11i.7z)
 * [Map compiler, CSV/VSC generator, and PAK generator tools for Linux from 2018-03-30](https://github.com/maraakate/daikatana/tree/master/assets/dktools_11f_test2_linux.tar.bz2)
 
 ## Language Packs ##
